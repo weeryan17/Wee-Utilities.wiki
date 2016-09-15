@@ -1,2 +1,2 @@
-### ### Welcome to the Wee-Utilities wiki!
-## ## This will contain info on the project
+# Welcome to the Wee-Utilities wiki!
+## This will contain info on the project
