@@ -1,0 +1,1 @@
+Werewolf wiki. to be modified more later
